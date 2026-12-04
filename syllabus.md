@@ -1,22 +1,22 @@
-# Syllabus — La stack ELK
+# Syllabus : La stack ELK
 
 ## 1. Fiche signalétique
 
 | Rubrique | Valeur |
 | --- | --- |
 | Intitulé | La stack ELK |
-| Titre visé | RNCP40573 — Expert en informatique et systèmes d'information |
+| Titre visé | RNCP40573, Expert en informatique et systèmes d'information |
 | Bloc optionnel visé | Aucun |
 | Durée | 3 jours, soit 21 h |
 | Langue | Français |
 | Public | Parcours EISI Data |
-| Version du cours | v1.1.0 |
+| Version du cours | v1.1.1 |
 | Dépôt du cours | <https://github.com/DiginamicAcademy/ELK-ElasticSearch-Logstash-Kibana> |
 
 ## 2. Public visé
 
 Le module s'adresse aux apprenants du parcours EISI Data qui préparent le titre
-RNCP40573 « Expert en informatique et systèmes d'information ». Aucun bloc
+RNCP40573 "Expert en informatique et systèmes d'information". Aucun bloc
 optionnel n'est déclaré pour ce module : le public visé est celui du titre, sans
 spécialisation optionnelle déclarée.
 
@@ -57,62 +57,60 @@ spécialisation optionnelle déclarée.
 
 ### 4.2 Contribution au titre RNCP40573
 
-Le module travaille les compétences suivantes du titre, portées dans
-`RNCP.yaml` :
+Le module travaille les compétences suivantes du titre :
 
 | Bloc | Compétence travaillée |
 | --- | --- |
-| BC01 — Définir une stratégie de systèmes d'information | Comparer les types d'architectures, identifier leurs cas d'usage et schématiser leurs interactions |
-| BC01 — Définir une stratégie de systèmes d'information | Analyser les composants d'une architecture, leurs fonctions et interactions, évaluer leurs performances et proposer des améliorations |
+| BC01 : Définir une stratégie de systèmes d'information | Comparer les types d'architectures, identifier leurs cas d'usage et schématiser leurs interactions |
+| BC01 : Définir une stratégie de systèmes d'information | Analyser les composants d'une architecture, leurs fonctions et interactions, évaluer leurs performances et proposer des améliorations |
 
-Le module couvre en outre des compétences de blocs optionnels **non déclarés**
-dans `config.yaml`, consignées dans `over_coverage` de `RNCP.yaml` :
+Le module couvre en outre des compétences de blocs optionnels non déclarés :
 
 | Bloc | Compétence travaillée |
 | --- | --- |
-| BC04 — (Option) Manager la cybersécurité des systèmes, applications et bases de données | Mener une analyse d'incident à partir des preuves pour en déterminer l'origine et l'impact |
-| BC04 — (Option) Manager la cybersécurité des systèmes, applications et bases de données | Identifier et alimenter des indicateurs d'activité pour le pilotage |
-| BC05 — (Option) Construire et implémenter des modèles de big data et d'IA | Analyser volume, vélocité et variété des données pour définir une stratégie d'analyse |
-| BC05 — (Option) Construire et implémenter des modèles de big data et d'IA | Extraire, transformer et charger des données, en évaluer la qualité et la pertinence |
-| BC05 — (Option) Construire et implémenter des modèles de big data et d'IA | Concevoir une base de données adaptée aux traitements analytiques |
-| BC06 — (Option) Concevoir et déployer des infrastructures DevOps automatisées | Mettre en œuvre une stratégie de monitoring et d'observabilité pour anticiper les incidents |
+| BC04 (option) : Manager la cybersécurité des systèmes, applications et bases de données | Mener une analyse d'incident à partir des preuves pour en déterminer l'origine et l'impact |
+| BC04 (option) : Manager la cybersécurité des systèmes, applications et bases de données | Identifier et alimenter des indicateurs d'activité pour le pilotage |
+| BC05 (option) : Construire et implémenter des modèles de big data et d'IA | Analyser volume, vélocité et variété des données pour définir une stratégie d'analyse |
+| BC05 (option) : Construire et implémenter des modèles de big data et d'IA | Extraire, transformer et charger des données, en évaluer la qualité et la pertinence |
+| BC05 (option) : Construire et implémenter des modèles de big data et d'IA | Concevoir une base de données adaptée aux traitements analytiques |
+| BC06 (option) : Concevoir et déployer des infrastructures DevOps automatisées | Mettre en œuvre une stratégie de monitoring et d'observabilité pour anticiper les incidents |
 
 ## 5. Programme
 
 Le module se déroule sur trois journées de 7 h. Il suit l'ordre du support : le
-TP1, puis le cours, puis le TP2. Les renvois « TP1, ex. x.y » et « TP2, ex. x.y »
+TP1, puis le cours, puis le TP2. Les renvois "TP1, ex. x.y" et "TP2, ex. x.y"
 du support désignent les exercices de chaque TP.
 
-### Jour 1 — TP1 : introduction à Elasticsearch (7 h)
+### Jour 1 : TP1, introduction à Elasticsearch (7 h)
 
 | Créneau | Contenu |
 | --- | --- |
-| Matin (3 h 30) | Mise en place de la stack Elasticsearch et Kibana en Docker, exercice 0 (accès au cluster), partie 1 — concepts, CRUD et mapping |
-| Après-midi (3 h 30) | Parties 2 à 4 — ingestion en Python, recherche et analyseurs, agrégations — puis mini-défi et restitution |
+| Matin (3 h 30) | Mise en place de la stack Elasticsearch et Kibana en Docker, exercice 0 (accès au cluster), partie 1 : concepts, CRUD et mapping |
+| Après-midi (3 h 30) | Parties 2 à 4 : ingestion en Python, recherche et analyseurs, agrégations, puis mini-défi et restitution |
 
-Le TP1 se conclut par le mini-défi « un moteur de recherche en ligne de
-commande » et la remise du dépôt GitHub personnel.
+Le TP1 se conclut par le mini-défi "un moteur de recherche en ligne de
+commande" et la remise du dépôt GitHub personnel.
 
-### Jour 2 — Cours : reprise et approfondissement (7 h)
+### Jour 2 : cours, reprise et approfondissement (7 h)
 
 | Créneau | Contenu |
 | --- | --- |
 | Matin (3 h 30) | Remise à plat des notions du TP1 : document, index, mapping, analyseurs, recherche, agrégations, ingestion en masse. Sous le capot : nœuds, shards, répliques, chemin d'une écriture et d'une recherche. ES\|QL. |
 | Après-midi (3 h 30) | Des offres aux logs : entités et événements, volume et vélocité. Logstash : pipeline, filtres, ECS, index ou data stream, fiabilité. Kibana : Discover, KQL, Lens, tableaux de bord. Préparation du TP2. |
 
-### Jour 3 — TP2 : ingestion et analyse de logs avec Logstash (7 h)
+### Jour 3 : TP2, ingestion et analyse de logs avec Logstash (7 h)
 
 | Horaire | Séquence |
 | --- | --- |
 | 09:00–09:45 | Mise en place : compte Logstash, premier pipeline (exercice 0) |
-| 09:45–10:45 | Partie 1 — Recharger les offres avec Logstash |
+| 09:45–10:45 | Partie 1 : recharger les offres avec Logstash |
 | 10:45–11:00 | Pause |
-| 11:00–12:30 | Partie 2 — Superviser et fiabiliser |
+| 11:00–12:30 | Partie 2 : superviser et fiabiliser |
 | 12:30–13:30 | Pause déjeuner |
-| 13:30–15:00 | Partie 3 — Transformer les logs d'accès |
+| 13:30–15:00 | Partie 3 : transformer les logs d'accès |
 | 15:00–15:15 | Pause |
-| 15:15–16:15 | Partie 4 — Enquête dans Kibana |
-| 16:15–17:00 | Partie 5 — Tableau de bord et restitution |
+| 15:15–16:15 | Partie 4 : enquête dans Kibana |
+| 16:15–17:00 | Partie 5 : tableau de bord et restitution |
 
 La journée se termine par la restitution du tableau de bord et du rapport
 d'incident.
@@ -167,7 +165,7 @@ secret versionné dans Git.
   `captures/tableau-de-bord.png`. Les fichiers `.env` et `data/access.log` ne
   doivent pas être versionnés.
 
-### TP1 — Introduction à Elasticsearch
+### TP1 : Introduction à Elasticsearch
 
 | Critère | Points |
 | --- | --- |
@@ -179,7 +177,7 @@ secret versionné dans Git.
 | `search.py` : filtres, facettes, pagination | 3 |
 | Pénalité : secret versionné dans Git | −2 |
 
-### TP2 — Ingestion et analyse de logs avec Logstash
+### TP2 : Ingestion et analyse de logs avec Logstash
 
 | Critère | Points |
 | --- | --- |
@@ -209,17 +207,17 @@ individuels sont organisés avec l'organisme de formation.
 
 ### Supports du cours
 
-- [Support de cours](https://github.com/DiginamicAcademy/ELK-ElasticSearch-Logstash-Kibana/blob/v1.1.0/Readme.md)
-- [Diapositives](https://github.com/DiginamicAcademy/ELK-ElasticSearch-Logstash-Kibana/blob/v1.1.0/slides.md)
-- [TP1 — Introduction à Elasticsearch](https://github.com/DiginamicAcademy/ELK-ElasticSearch-Logstash-Kibana/blob/v1.1.0/TP1%20-%20Introduction/Readme.md)
-- [TP2 — Ingestion et analyse de logs avec Logstash](https://github.com/DiginamicAcademy/ELK-ElasticSearch-Logstash-Kibana/blob/v1.1.0/TP2%20-%20Logstash/Readme.md)
+- [Support de cours](https://github.com/DiginamicAcademy/ELK-ElasticSearch-Logstash-Kibana/blob/v1.1.1/Readme.md)
+- [Diapositives](https://github.com/DiginamicAcademy/ELK-ElasticSearch-Logstash-Kibana/blob/v1.1.1/slides.md)
+- [TP1 : Introduction à Elasticsearch](https://github.com/DiginamicAcademy/ELK-ElasticSearch-Logstash-Kibana/blob/v1.1.1/TP1%20-%20Introduction/Readme.md)
+- [TP2 : Ingestion et analyse de logs avec Logstash](https://github.com/DiginamicAcademy/ELK-ElasticSearch-Logstash-Kibana/blob/v1.1.1/TP2%20-%20Logstash/Readme.md)
 
 ### Documentation
 
 - [Documentation Elastic](https://www.elastic.co/docs) et [notes de version](https://www.elastic.co/docs/release-notes)
 - [Query DSL](https://www.elastic.co/docs/reference/query-languages/querydsl) et [ES|QL](https://www.elastic.co/docs/reference/query-languages/esql)
 - [Logstash : configuration sous Docker](https://www.elastic.co/docs/reference/logstash/docker-config) et [sécurisation de la connexion](https://www.elastic.co/docs/reference/logstash/secure-connection)
-- [ECS — Elastic Common Schema](https://www.elastic.co/docs/reference/ecs)
+- [ECS : Elastic Common Schema](https://www.elastic.co/docs/reference/ecs)
 - [Data streams de logs et mode logsdb](https://www.elastic.co/docs/manage-data/data-store/data-streams/logs-data-stream)
 
 ### Versions de référence
@@ -229,7 +227,6 @@ Stack Elastic 9.5.4 (Elasticsearch, Kibana, Logstash), client Python
 
 ## 11. Mise à jour
 
-Ce syllabus a été généré le **3 décembre 2026** à partir de `config.yaml` et du
-contenu du dépôt du cours extrait sur la version **v1.1.0**. Il est régénéré à
-chaque version publiée du cours ; `RNCP.yaml` et `syllabus.md` forment les
-documents de référence de la partie pédagogique.
+- Dernière mise à jour du syllabus : 4 décembre 2026.
+- Version du cours : v1.1.1.
+- Référentiel RNCP consulté le 4 décembre 2026 : [RNCP40573](https://www.francecompetences.fr/recherche/rncp/40573/).
